@@ -231,7 +231,7 @@ class SI1145:
     def als_range_high(self) -> Tuple[bool, bool]:
         """Visbile and IR high range values"""
         # return both vis and ir range
-        return self._als_vis_range_high, self._als_ir_range_high
+        return self.als_vis_range_high, self.als_ir_range_high
 
     @als_range_high.setter
     def als_range_high(self, enable: bool) -> None:
