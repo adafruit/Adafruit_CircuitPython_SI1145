@@ -150,7 +150,6 @@ class SI1145:
         else:
             chlist &= ~0b10000000
         self._param_set(_RAM_CHLIST, chlist)
-        self._als_enabled = enable
 
         self._ucoeff_0 = (0x29,)
         self._ucoeff_1 = (0x89,)
